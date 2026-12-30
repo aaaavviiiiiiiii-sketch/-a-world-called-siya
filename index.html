@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A World Called Siya</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ min-height:100vh;
+ color:white;
+ font-family:Georgia,serif;
+ background:linear-gradient(180deg,#101b46,#534c91,#d98eb8);
+ overflow-x:hidden;
+}
+main{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ text-align:center;
+ padding:65px 20px 30px;
+ position:relative;
+ overflow:hidden;
+}
+.stars{
+ position:absolute;inset:0;
+ background-image:radial-gradient(white 1px,transparent 1px);
+ background-size:35px 35px;
+ opacity:.6;
+}
+h1{
+ position:relative;
+ font-size:clamp(36px,9vw,58px);
+ margin:45px 0 15px;
+ text-shadow:0 0 25px #ffb9e7;
+}
+p{position:relative;line-height:1.7}
+.island{
+ position:relative;
+ width:290px;height:145px;
+ margin-top:110px;
+ border-radius:50%;
+ background:linear-gradient(#82dba5,#247c79);
+ box-shadow:0 25px 45px #111b4d;
+ animation:float 4s infinite ease-in-out;
+}
+.island:before{
+ content:"🌳 🏡 🌸";
+ position:absolute;
+ top:-65px;left:50%;
+ transform:translateX(-50%);
+ font-size:55px;white-space:nowrap;
+}
+@keyframes float{
+ 50%{transform:translateY(-12px)}
+}
+button{
+ position:relative;
+ margin-top:65px;
+ padding:17px 32px;
+ border:0;border-radius:40px;
+ background:linear-gradient(120deg,#ff83bd,#9d8aff);
+ color:white;font-size:17px;
+ font-weight:bold;
+ box-shadow:0 8px 30px #dc8ccc88;
+}
+#message{margin-top:25px}
+footer{position:relative;margin-top:auto;padding-top:55px;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+<div class="stars"></div>
+<h1>A World Called Siya</h1>
+<p>A little universe full of beautiful moments ✨</p>
+<div class="island"></div>
+<button onclick="start()">Enter Our World ✨</button>
+<p id="message">A magical world is waiting for you.</p>
+<footer>Made with care · New Year 2027 🌙</footer>
+</main>
+<script>
+function start(){
+ document.getElementById("message").innerHTML=
+ "Welcome to our magical world! 🌸<br>Our adventure begins here.";
+}
+</script>
+</body>
+</html>
